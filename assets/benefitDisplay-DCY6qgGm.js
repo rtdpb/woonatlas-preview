@@ -1,0 +1,1 @@
+var e=new Intl.NumberFormat(`nl-NL`,{style:`currency`,currency:`EUR`}),t=t=>e.format(Math.abs(t)/100);function n(e){return e===0?`Precies terugverdiend`:t(e)+(e>0?` voordeel`:` tekort`)}function r(e){return e===0?`Geen verschil`:t(e)+(e>0?` bespaard`:` extra kosten`)}function i(e){return t(e)+(e<0?` tegoed`:``)}export{r as n,n as r,i as t};
