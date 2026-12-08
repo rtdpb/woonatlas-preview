@@ -1,0 +1,1 @@
+import{g as e,p as t}from"./jsx-runtime-CDPBL4pF.js";var n=e(t(),1);function r(e,t=`input`){let r=(0,n.useRef)(null);return(0,n.useEffect)(()=>{if(!e)return;let n=requestAnimationFrame(()=>{r.current&&(r.current.open=!0,r.current.querySelector(t)?.focus())});return()=>cancelAnimationFrame(n)},[e,t]),r}export{r as t};
